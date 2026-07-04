@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shree Krishna Multipurpose Hall</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ================= LOADING SCREEN ================= -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <img src="logo.png.jpeg" alt="Shree Krishna Multipurpose Hall">
+
+        <h1>Shree Krishna Multipurpose Hall & Shraddha Lawns.</h1>
+
+        <p>Luxury Weddings • Engagements • Receptions • Corporate Events • and Many More</p>
+
+        <div class="gold-line"></div>
+
+    </div>
+
+</div>
+
+<header>
+
+    <div class="logo">
+        <img src="logo.png.jpeg" alt="Hall Logo">
+
+        <div class="logo-text">
+            <h1>Shree Krishna Multipurpose Hall. </h1>
+            <h2>Shraddha Lawns.</h2>
+            
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <select id="lang" onchange="changeLang()">
+        <option value="en">English</option>
+        <option value="hi">Hindi</option>
+        <option value="mr">Marathi</option>
+    </select>
+
+</header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <select id="lang" onchange="changeLang()">
+    <option value="en">English</option>
+    <option value="hi">Hindi</option>
+    <option value="mr">Marathi</option>
+  </select>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+  <div class="text">
+    <h2 id="title">Place Where Moments Become Memories</h2>
+    <p id="subtitle">Dream Weddings & Grand Celebrations</p>
+
+    <div class="btns">
+      <button onclick="callNow()">CALL NOW</button>
+      <button onclick="whatsapp()">WHATSAPP</button>
+      <button onclick="bookNow()">BOOK NOW</button>
+    </div>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Shree Krishna Multipurpose Hall & Shraddha Lawns is a premium wedding destination built for grand celebrations in your budget.
+  </p>
+
+  <div class="stats">
+    <div><b>2022</b><br>Established</div>
+    <div><b>400+</b><br>Events Done</div>
+    <div><b>1000+</b><br>Happy Clients</div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Services</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Plate System</h3>
+      <p>Rates depend on number of guests and menu selection.</p>
+    </div>
+
+    <div class="card">
+      <h3>Decoration</h3>
+      <p>Custom decoration with affordable charges.</p>
+    </div>
+
+    <div class="card">
+      <h3>Full Package</h3>
+      <p>Food cooking and serving utensils,in dine table and chair,polite staff, table and utesils cleaning staff, standard hall setup included all within one price set during discussion </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Hall & Lawns
+    <p>Hall is available for all your celebrations with the presence of large and spacious Shraddha Lawns to make your events more asthetic and luxurious.</p>
+    </h3>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <h2>Gallery</h2>
+
+  <div class="gallery">
+    <img src="g1.jpg.jpeg" onclick="openImage(this.src)" alt="Gallery Image">
+    <img src="g2.jpg.jpeg" onclick="openImage(this.src)" alt="Gallery Image">
+    <img src="g3.jpg.jpeg" onclick="openImage(this.src)" alt="Gallery Image">
+    <img src="g4.jpg.jpeg" onclick="openImage(this.src)" alt="Gallery Image">
+    <img src="g5.jpg.jpeg" onclick="openImage(this.src)" alt="Gallery Image">
+    <img src="g6.jpg.jpeg" onclick="openImage(this.src)" alt="Gallery Image">
+    <img src="g7.jpg.jpeg" onclick="openImage(this.src)" alt="Gallery Image">
+    <img src="g8.jpg.jpeg" onclick="openImage(this.src)" alt="Gallery Image">
+    <img src="g9.jpg.jpeg" onclick="openImage(this.src)" alt="Gallery Image">
+    <img src="g10.jpg.jpeg" onclick="openImage(this.src)" alt="Gallery Image">
+    <img src="g11.jpg.jpeg" onclick="openImage(this.src)" alt="Gallery Image">
+    <img src="g12.jpg.jpeg" onclick="openImage(this.src)" alt="Gallery Image">
+  </div>
+
+<div id="lightbox">
+    <span class="close" onclick="closeImage()">&times;</span>
+
+    <button class="prev" onclick="prevImage()">❮</button>
+
+    <img id="lightbox-img">
+
+    <button class="next" onclick="nextImage()">❯</button>
+</div>
+
+
+<!-- ===== Premium Location Section ===== -->
+<section class="location-section" id="location">
+
+    <div class="location-card">
+
+        <h2 class="location-title">
+            📍 Find Your Way to Our Hall
+        </h2>
+
+        <p class="location-subtitle">
+            Celebrate your special moments at
+            <strong>Shree Krishna Multipurpose Hall</strong>,
+            Koparde Haveli, Karad.
+        </p>
+
+        <iframe
+            src="https://www.google.com/maps?q=Shree+Krishna+Multipurpose+Hall+Koparde+Haveli+Karad&output=embed"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+
+        <div class="location-buttons">
+
+            <a href="tel:+919822275405" class="call-btn">
+                📞 Call Now
+            </a>
+
+            <a href="https://maps.google.com/?q=Shree+Krishna+Multipurpose+Hall+Koparde+Haveli+Karad"
+               target="_blank"
+               class="direction-btn">
+                🧭 Get Directions
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+      
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <h2>Customer Reviews</h2>
+
+  <div class="review">
+    <p>"Great Hall with elegant and polite service in your budget."</p>
+    <span>- Customer Reviews</span>
+  </div>
+
+  <div class="rating">
+    <span class="star" data-value="1">★</span>
+    <span class="star" data-value="2">★</span>
+    <span class="star" data-value="3">★</span>
+    <span class="star" data-value="4">★</span>
+    <span class="star" data-value="5">★</span>
+</div>
+
+<textarea placeholder="Write your review"></textarea>
+
+<button id="reviewBtn">Submit Review</button>
+
+<!-- VIDEO -->
+<section id="video">
+  <h2>Video Reviews</h2>
+  <video controls>
+    <source src="videos/v1.mp4.MP4">
+    <source src="videos/v2.mp4.MP4">
+    <source src="videos/v3.mp4">
+  </video>
+</section>
+
+<!-- ENQUIRY -->
+<section id="contact">
+  <h2>Enquiry Form</h2>
+
+  <form onsubmit="submitForm(event)">
+    <input type="text" placeholder="Name" required>
+    <input type="tel" placeholder="Your Phone Number" required>
+    <input type="date" required>
+    <input type="text" placeholder="Event Type">
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Submit</button>
+  </form>
+
+  <p>Email: skchavan6366@gmail.com</p>
+  <p>Location: Koparde Haveli, Karad</p>
+
+  <p>© copyrights reserved
+Shree Krishna Multipurpose Hall, Koparde Haveli.</p>
+</section>
+
+<!-- FLOAT BUTTONS -->
+<div class="float">
+  <button onclick="callNow()">📞</button>
+  <button onclick="whatsapp()">💬</button>
+  <button onclick="bookNow()">📅</button>
+</div>
+
+<!-- POPUP -->
+<div id="popup">
+  <div class="popup-box">
+    <p id="popupText"></p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

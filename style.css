@@ -1,0 +1,957 @@
+/* ==========================
+   SHREE KRISHNA MULTIPURPOSE HALL
+   PREMIUM LUXURY CSS - PART 1
+========================== */
+
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#080808;
+    color:#fff;
+    overflow-x:hidden;
+    line-height:1.6;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#D4AF37;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#FFD700;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:rgba(0,0,0,.75);
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+    z-index:1000;
+    border-bottom:1px solid rgba(212,175,55,.15);
+    transition:.4s;
+}
+
+/* ================= LOGO ================= */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    flex-shrink:0;
+}
+
+.logo img{
+    width:55px;
+    height:55px;
+    object-fit:contain;
+}
+
+.logo-text h1{
+    margin:0;
+    font-size:24px;
+    color:#D4AF37;
+    line-height:1.1;
+    white-space:nowrap;
+}
+
+.logo-text small{
+    display:block;
+    color:#ccc;
+    font-size:14px;
+    margin-top:2px;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    display:flex;
+    gap:28px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+    position:relative;
+    transition:.35s;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-7px;
+    width:0%;
+    height:2px;
+    background:#D4AF37;
+    transition:.35s;
+}
+
+nav a:hover{
+    color:#D4AF37;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    height:100vh;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("hero.jpg.jpeg"); 
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* ================= BUTTONS ================= */
+
+.btns{
+    margin-top:35px;
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.btns button{
+    padding:15px 34px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.4s;
+}
+
+.btns button:first-child{
+    background:#D4AF37;
+    color:#111;
+}
+
+.btns button:last-child{
+    background:transparent;
+    border:2px solid #D4AF37;
+    color:white;
+}
+
+.btns button:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 28px rgba(212,175,55,.35);
+}
+
+/* ==========================
+   PREMIUM LUXURY CSS - PART 2
+   Sections | Stats | Services | Gallery | Contact
+========================== */
+
+/* GENERAL SECTIONS */
+
+section{
+    padding:90px 8%;
+}
+
+section h2{
+    text-align:center;
+    font-size:42px;
+    color:#D4AF37;
+    margin-bottom:15px;
+    font-weight:700;
+    text-shadow:0 0 15px rgba(212,175,55,.25);
+}
+
+section p{
+    text-align:center;
+    color:#d5d5d5;
+    max-width:750px;
+    margin:0 auto 50px;
+    line-height:1.8;
+}
+
+/* ================= STATS ================= */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-top:50px;
+}
+
+.stats div{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(212,175,55,.15);
+    border-radius:18px;
+    padding:35px 20px;
+    text-align:center;
+    transition:.4s;
+    backdrop-filter:blur(10px);
+}
+
+.stats div:hover{
+    transform:translateY(-10px);
+    border-color:#D4AF37;
+    box-shadow:0 15px 35px rgba(212,175,55,.20);
+}
+
+.stats h3{
+    font-size:42px;
+    color:#D4AF37;
+    margin-bottom:10px;
+}
+
+.stats p{
+    margin:0;
+    color:#ddd;
+    font-size:16px;
+}
+
+/* ================= SERVICES ================= */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(212,175,55,.15);
+    border-radius:22px;
+    padding:35px 25px;
+    text-align:center;
+    transition:.45s;
+    backdrop-filter:blur(12px);
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    border-color:#D4AF37;
+    box-shadow:0 20px 45px rgba(212,175,55,.20);
+}
+
+.card h3{
+    color:#D4AF37;
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#d8d8d8;
+    font-size:15px;
+    line-height:1.8;
+    margin:0;
+}
+
+/* ================= GALLERY ================= */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:22px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:18px;
+    transition:.45s;
+    cursor:pointer;
+    border:2px solid transparent;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+    border-color:#D4AF37;
+    box-shadow:0 18px 40px rgba(212,175,55,.25);
+}
+
+/* ================= CONTACT FORM ================= */
+
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:16px 20px;
+    margin-bottom:18px;
+    border:none;
+    border-radius:14px;
+    background:rgba(255,255,255,.08);
+    color:white;
+    font-size:16px;
+    outline:none;
+    border:1px solid rgba(212,175,55,.15);
+    transition:.35s;
+}
+
+form input::placeholder,
+form textarea::placeholder{
+    color:#bbb;
+}
+
+form input:focus,
+form textarea:focus{
+    border-color:#D4AF37;
+    box-shadow:0 0 15px rgba(212,175,55,.20);
+}
+
+form textarea{
+    min-height:160px;
+    resize:vertical;
+}
+
+form button{
+    background:#D4AF37;
+    color:#111;
+    border:none;
+    padding:15px 35px;
+    border-radius:50px;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.35s;
+}
+
+form button:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(212,175,55,.35);
+}
+
+/* ==========================
+   PREMIUM LUXURY CSS - PART 3
+   Floating Buttons | Popup | Location | Footer | Responsive
+========================== */
+
+/* ===== Floating Buttons ===== */
+
+.float{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    z-index:999;
+}
+
+.float button,
+.float a{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    border:none;
+    background:#D4AF37;
+    color:#111;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    cursor:pointer;
+    font-size:24px;
+    font-weight:bold;
+    box-shadow:0 10px 25px rgba(212,175,55,.35);
+    transition:.35s;
+}
+
+.float button:hover,
+.float a:hover{
+    transform:translateY(-6px) scale(1.08);
+    box-shadow:0 15px 35px rgba(212,175,55,.45);
+}
+
+/* ===== Popup ===== */
+
+#popup{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.75);
+    backdrop-filter:blur(6px);
+    z-index:10000;
+}
+
+.popup-box{
+    width:90%;
+    max-width:420px;
+    background:#fff;
+    color:#111;
+    border-radius:20px;
+    padding:30px;
+    margin:120px auto;
+    text-align:center;
+    box-shadow:0 20px 50px rgba(0,0,0,.35);
+}
+
+.popup-box h3{
+    color:#D4AF37;
+    margin-bottom:15px;
+}
+
+.popup-box button{
+    margin-top:20px;
+    background:#D4AF37;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+/* ===== Premium Location (UNCHANGED) ===== */
+
+.location-section{
+    padding:80px 8%;
+    display:flex;
+    justify-content:center;
+}
+
+.location-card{
+    width:100%;
+    max-width:1100px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:25px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+}
+
+.location-title{
+    font-size:2.5rem;
+    color:#FFD700;
+    margin-bottom:10px;
+}
+
+.location-subtitle{
+    color:#eee;
+    margin-bottom:30px;
+    font-size:1.1rem;
+}
+
+.location-card iframe{
+    width:100%;
+    height:420px;
+    border:none;
+    border-radius:20px;
+}
+
+.location-buttons{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.location-buttons a{
+    padding:14px 28px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.35s;
+}
+
+.call-btn{
+    background:#D4AF37;
+    color:#111;
+}
+
+.direction-btn{
+    background:transparent;
+    border:2px solid #D4AF37;
+    color:#fff;
+}
+
+.location-buttons a:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 30px rgba(212,175,55,.4);
+}
+
+/* ===== Footer ===== */
+
+footer{
+    background:#050505;
+    border-top:1px solid rgba(212,175,55,.15);
+    padding:30px 8%;
+    text-align:center;
+    color:#ccc;
+    font-size:15px;
+}
+
+footer a{
+    color:#D4AF37;
+    text-decoration:none;
+}
+
+footer a:hover{
+    color:#FFD700;
+}
+
+/* ===== Animations ===== */
+
+.card,
+.gallery img,
+.stats div,
+.location-card{
+    animation:fadeUp .8s ease both;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ===== Mobile Responsive ===== */
+
+@media (max-width:768px){
+
+    header{
+        padding:15px 20px;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .logo img{
+        width:55px;
+        height:55px;
+    }
+
+    .logo-text h1{
+        font-size:22px;
+    }
+
+    .text{
+        text-align:center;
+        margin:auto;
+    }
+
+    .text h2{
+        font-size:40px;
+    }
+
+    .text p{
+        font-size:17px;
+    }
+
+    .btns{
+        justify-content:center;
+    }
+
+    section{
+        padding:70px 6%;
+    }
+
+    .location-card{
+        padding:20px;
+    }
+
+    .location-card iframe{
+        height:300px;
+    }
+
+    .float{
+        right:15px;
+        bottom:15px;
+    }
+
+    .float button,
+    .float a{
+        width:55px;
+        height:55px;
+        font-size:20px;
+    }
+}
+
+/* ================= LOADING SCREEN ================= */
+
+#loader{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:#050505;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999999;
+    transition:opacity .8s ease, visibility .8s ease;
+}
+
+.loader-content{
+    text-align:center;
+    animation:loaderFade 1.2s ease;
+}
+
+.loader-content img{
+    width:130px;
+    margin-bottom:25px;
+    animation:spinLogo 3s linear infinite;
+}
+
+.loader-content h1{
+    color:#D4AF37;
+    font-size:38px;
+    margin-bottom:10px;
+    letter-spacing:1px;
+}
+
+.loader-content p{
+    color:#ddd;
+    font-size:17px;
+    margin-bottom:25px;
+}
+
+.gold-line{
+    width:220px;
+    height:5px;
+    margin:auto;
+    border-radius:50px;
+    background:linear-gradient(
+    90deg,
+    transparent,
+    #D4AF37,
+    #FFD700,
+    #D4AF37,
+    transparent);
+
+    background-size:300% 100%;
+
+    animation:goldMove 2s linear infinite;
+}
+
+.loader-hide{
+    opacity:0;
+    visibility:hidden;
+}
+
+@keyframes loaderFade{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes goldMove{
+    from{
+        background-position:0%;
+    }
+    to{
+        background-position:300%;
+    }
+}
+
+@keyframes spinLogo{
+    0%{
+        transform:rotateY(0deg);
+    }
+
+    100%{
+        transform:rotateY(360deg);
+    }
+}
+
+
+#about{
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("about-bg1.jpg.jpeg"); /* Change to your image name */
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+
+#about h2{
+    font-size: 42px;   /* Heading size */
+    margin-bottom: 20px;
+}
+
+#about p{
+    font-size: 22px;   /* Paragraph size */
+    line-height: 1.8;
+}
+
+#about .stats{
+    font-size: 20px;   /* Statistics text */
+}
+
+#about .stats b{
+    font-size: 32px;   /* 2022, 400+, 1000+ */
+}
+
+
+#services{
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("about-bg1.jpg.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    padding: 80px 20px;
+}
+
+#gallery{
+    background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("about-bg2.jpg.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 80px 20px;
+}
+
+.location-section{
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("about-bg1.jpg.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 80px 20px;
+}
+
+
+/* ===== Customer Reviews ===== */
+
+#reviews{
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#reviews textarea{
+    width: 80%;
+    max-width: 700px;
+    height: 180px;
+    padding: 18px;
+    margin-top: 20px;
+    border: 2px solid gold;
+    border-radius: 15px;
+    font-size: 18px;
+    resize: vertical;
+    outline: none;
+    background: rgba(255,255,255,0.95);
+    color: #222;
+}
+
+#reviews textarea:focus{
+    border-color: #FFD700;
+    box-shadow: 0 0 12px rgba(255,215,0,0.6);
+}
+
+#reviews button{
+    margin-top: 20px;
+    padding: 14px 35px;
+    background: linear-gradient(45deg, #d4af37, #FFD700);
+    color: black;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#reviews button:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 15px gold;
+}
+
+
+/* ===== Gallery Lightbox ===== */
+
+.gallery img{
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gallery img:hover{
+    transform: scale(1.05);
+}
+
+#lightbox{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+#lightbox img{
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 12px;
+    border: 4px solid gold;
+}
+
+#lightbox span{
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ===== Lightbox Navigation ===== */
+
+#lightbox .prev,
+#lightbox .next{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(212,175,55,0.9);
+    color: white;
+    border: none;
+    font-size: 35px;
+    padding: 12px 18px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+#lightbox .prev{
+    left: 20px;
+}
+
+#lightbox .next{
+    right: 20px;
+}
+
+#lightbox .prev:hover,
+#lightbox .next:hover{
+    background: gold;
+    color: black;
+}
+
+#lightbox .close{
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 45px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#lightbox .close:hover{
+    color: gold;
+}
+
+/* ===== Star Rating ===== */
+
+.rating{
+    margin:20px 0;
+    text-align:center;
+}
+
+.rating .star{
+    font-size:40px;
+    color:#777;
+    cursor:pointer;
+    transition:0.3s;
+    margin:0 5px;
+}
+
+.rating .star:hover{
+    color:gold;
+    transform:scale(1.2);
+}
+
+.rating .star.active{
+    color:gold;
+}
+
+#reviewBtn{
+    background:linear-gradient(45deg,#d4af37,#FFD700);
+    color:black;
+    border:none;
+    padding:14px 35px;
+    font-size:18px;
+    font-weight:bold;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#reviewBtn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px gold;
+}
